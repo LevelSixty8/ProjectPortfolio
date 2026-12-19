@@ -7,6 +7,7 @@ Selected work in C#, JavaScript and C++. Explore the projects by area of enginee
 - [Software engineering and full-stack](#software-engineering-and-full-stack)
 - [Software testing and quality assurance](#software-testing-and-quality-assurance)
 - [Gameplay programming](#gameplay-programming)
+- [Academic service development](#academic-service-development)
 - [Academic C++ case studies](#academic-c-case-studies)
 
 ## Featured project
@@ -25,6 +26,7 @@ The browser interface communicates with the C# backend through HTTP and JSON end
 
 - [JavaScript viewer](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Viewer/map.js) — interactive map rendering and user actions.
 - [C# backend](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Program.cs) — generation, request handling and JSON responses.
+- [WCF client–service application](projects/wcf-client-service.md) — C#, SOAP service integration, Windows Forms and a console client.
 - [Academic C++ case studies](#academic-c-case-studies) — parsing, program execution and graph algorithms.
 
 ## Software testing and quality assurance
@@ -35,7 +37,7 @@ The map generator includes automated acceptance checks for graph connectivity, t
 - [Successful GitHub Actions run](https://github.com/LevelSixty8/procedural-level-map-generator/actions/runs/50152141812) — recorded result for the acceptance matrix.
 - The acceptance code also contains separate forced-fallback fixtures that verify rejection, ordered fallback selection and exhaustion.
 
-[Academic C++ case studies](#academic-c-case-studies) provide additional examples of testing and validation.
+[WCF client–service application](projects/wcf-client-service.md) documents historical functional checks across two service/client configurations. [Academic C++ case studies](#academic-c-case-studies) provide additional examples of testing and validation.
 
 ## Gameplay programming
 
@@ -44,6 +46,14 @@ The Directive Zero prototype demonstrates C# gameplay systems for procedural lev
 - [Project and setup instructions](https://github.com/LevelSixty8/procedural-level-map-generator)
 - [Generation and replay implementation](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Program.cs)
 - [Map viewer](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Viewer/map.js)
+
+## Academic service development
+
+### [WCF client–service application](projects/wcf-client-service.md)
+
+**C# · .NET Framework 4.8 · WCF · SOAP/WSDL · Windows Forms**
+
+ASU coursework demonstrating service contracts, a desktop GUI client and a self-hosted service with a separate console client. The archived Windows testing recorded successful functional checks across all four components. The final archive was reviewed for source completeness, with historical results identified in the case study.
 
 ## Academic C++ case studies
 
