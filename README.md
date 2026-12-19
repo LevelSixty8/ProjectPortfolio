@@ -1,6 +1,13 @@
 # Project Portfolio
 
-Selected projects by John Johnson, focused on software engineering, automated testing and gameplay programming.
+John Johnson | Computer Science, Arizona State University
+
+Selected work in C#, JavaScript and C++. Explore the projects by area of engineering.
+
+- [Software engineering and full-stack](#software-engineering-and-full-stack)
+- [Software testing and quality assurance](#software-testing-and-quality-assurance)
+- [Gameplay programming](#gameplay-programming)
+- [Academic C++ case studies](#academic-c-case-studies)
 
 ## Featured project
 
@@ -8,24 +15,39 @@ Selected projects by John Johnson, focused on software engineering, automated te
 
 **C# · .NET 8 · JavaScript · HTML/CSS**
 
-An interactive, standalone prototype developed for Directive Zero, an independent game currently in development. The browser-based viewer communicates with a C# backend through HTTP and JSON to generate maps, navigate branching routes and export reproducible replays.
+An interactive, standalone prototype for Directive Zero, an independent game in development. I built seeded procedural generation, a browser-based map viewer, graph validation, route progression and deterministic replay.
 
-- Built seeded procedural generation and an interactive map viewer.
-- Implemented graph validation, progression rules and deterministic replay.
-- Developed automated acceptance checks for route connectivity, traversal, checkpoints and fallback behavior.
+[Run the prototype](https://github.com/LevelSixty8/procedural-level-map-generator#getting-started) · [View source](https://github.com/LevelSixty8/procedural-level-map-generator) · [Automated validation run](https://github.com/LevelSixty8/procedural-level-map-generator/actions/runs/50152141812)
 
-The [GitHub Actions validation run](https://github.com/LevelSixty8/procedural-level-map-generator/actions/runs/50152141812) completed successfully. Its acceptance matrix covered 600 configurations across three map profiles, 50 seeds and four party sizes. Separate forced-fallback checks verified rejection, fallback selection and exhaustion behavior.
+## Software engineering and full-stack
 
-| Explore | Link |
-| --- | --- |
-| Run the prototype | [Setup and usage instructions](https://github.com/LevelSixty8/procedural-level-map-generator#getting-started) |
-| Browser interface | [JavaScript viewer](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Viewer/map.js) |
-| C# backend | [HTTP and JSON handling](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Program.cs) |
-| Validation and replay | [Acceptance checks](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Acceptance.cs) |
+The browser interface communicates with the C# backend through HTTP and JSON endpoints to generate maps, navigate branching routes and export reproducible replays.
 
-## Selected academic projects
+- [JavaScript viewer](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Viewer/map.js) — interactive map rendering and user actions.
+- [C# backend](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Program.cs) — generation, request handling and JSON responses.
+- [Academic C++ case studies](#academic-c-case-studies) — parsing, program execution and graph algorithms.
 
-These C++ case studies document implementation work completed at Arizona State University.
+## Software testing and quality assurance
+
+The map generator includes automated acceptance checks for graph connectivity, traversal, progression, deterministic replay and fallback behavior.
+
+- [Acceptance checks](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Acceptance.cs) — 600 configurations across three map profiles, 50 seeds and four party sizes.
+- [Successful GitHub Actions run](https://github.com/LevelSixty8/procedural-level-map-generator/actions/runs/50152141812) — recorded result for the acceptance matrix.
+- The acceptance code also contains separate forced-fallback fixtures that verify rejection, ordered fallback selection and exhaustion.
+
+[Academic C++ case studies](#academic-c-case-studies) provide additional examples of testing and validation.
+
+## Gameplay programming
+
+The Directive Zero prototype demonstrates C# gameplay systems for procedural level generation, branching routes, map progression and deterministic replays.
+
+- [Project and setup instructions](https://github.com/LevelSixty8/procedural-level-map-generator)
+- [Generation and replay implementation](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Program.cs)
+- [Map viewer](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Viewer/map.js)
+
+## Academic C++ case studies
+
+Selected implementation work completed at ASU, presented as concise technical case studies.
 
 | Project | Focus | Earlier recorded test results |
 | --- | --- | --- |
@@ -33,12 +55,6 @@ These C++ case studies document implementation work completed at Arizona State U
 | [Polynomial Processor](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/polynomial-processor.md) | Expression parsing, semantic validation and evaluation | 154/154 |
 | [Graph Algorithms](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/graph-algorithms.md) | Graph traversal and shortest-path computation | 221/221 valid-graph cases |
 
-The academic projects compiled again during the portfolio review. The graph project also passed a shortest-path smoke test. The original complete test suites were not rerun in that review. The coursework is presented as case studies, with source and course-supplied frameworks retained separately.
-
-## Areas of interest
-
-- Full-stack and general software engineering
-- Software testing, validation and reproducibility
-- Gameplay programming and C# systems development
+All three projects compiled again during the portfolio review. Graph Algorithms also passed a shortest-path smoke test. The original full test suites have historical results listed above. Course source and supplied frameworks are retained separately.
 
 [GitHub profile](https://github.com/LevelSixty8)
