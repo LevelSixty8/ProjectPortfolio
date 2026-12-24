@@ -1,0 +1,98 @@
+@model MsgApp.Models.SenderMessageViewModel
+
+@{
+    ViewBag.Title = "Sender";
+}
+
+<h2>Message Sender</h2>
+
+<p>
+    Send a message through the localhost messaging service.
+</p>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    @Html.ValidationSummary(
+        true,
+        "",
+        new { @class = "text-danger" })
+
+    <div class="form-group">
+        @Html.LabelFor(m => m.SenderID)
+
+        @Html.TextBoxFor(
+            m => m.SenderID,
+            new { @class = "form-control" })
+
+        @Html.ValidationMessageFor(
+            m => m.SenderID,
+            "",
+            new { @class = "text-danger" })
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(m => m.ReceiverID)
+
+        @Html.TextBoxFor(
+            m => m.ReceiverID,
+            new { @class = "form-control" })
+
+        @Html.ValidationMessageFor(
+            m => m.ReceiverID,
+            "",
+            new { @class = "text-danger" })
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(m => m.MessageText)
+
+        @Html.TextAreaFor(
+            m => m.MessageText,
+            new
+            {
+                @class = "form-control",
+                rows = "5"
+            })
+
+        @Html.ValidationMessageFor(
+            m => m.MessageText,
+            "",
+            new { @class = "text-danger" })
+    </div>
+
+    <br />
+
+    <button type="submit"
+            class="btn btn-primary">
+        Send Message
+    </button>
+}
+
+@if (!string.IsNullOrWhiteSpace(Model.StatusMessage))
+{
+    <br />
+
+    <div class="alert alert-success">
+        @Model.StatusMessage
+    </div>
+}
+
+@if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+{
+    <br />
+
+    <div class="alert alert-danger">
+        @Model.ErrorMessage
+    </div>
+}
+
+<hr />
+
+<p>
+    @Html.ActionLink(
+        "Open Receiver Page",
+        "Receiver",
+        "Message")
+</p>

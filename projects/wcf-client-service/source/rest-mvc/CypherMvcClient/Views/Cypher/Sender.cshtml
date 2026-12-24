@@ -1,0 +1,52 @@
+@model CypherMvcClient.Models.CypherViewModel
+
+@{
+    ViewBag.Title = "Sender";
+}
+
+<h2>Sender Page - Encrypt Message</h2>
+
+@using (Html.BeginForm())
+{
+    <div>
+        <label>Please type your message in the text box</label><br />
+        @Html.TextBoxFor(m => m.InputText, new { style = "width:400px;" })
+    </div>
+
+    <br />
+
+    <div>
+        <label>Enter seed</label><br />
+        @Html.TextBoxFor(m => m.Seed, new { type = "number", min = "2", max = "5" })
+    </div>
+
+    <br />
+
+    <input type="submit" value="Encrypt" />
+}
+
+@if (!string.IsNullOrEmpty(Model.ErrorMessage))
+{
+    <p style="color:red;">@Model.ErrorMessage</p>
+}
+
+
+@if (!string.IsNullOrEmpty(Model.Result))
+{
+    <hr />
+    <h3>Encrypted Message</h3>
+    <p>@Model.Result</p>
+
+    <p>
+        @Html.ActionLink(
+            "Send to Receiver Page",
+            "Receiver",
+            "Cypher",
+            new { inputText = Model.Result, seed = Model.Seed },
+            null)
+    </p>
+}
+
+<p>
+    @Html.ActionLink("Go to Receiver Page", "Receiver", "Cypher")
+</p>

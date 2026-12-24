@@ -18,12 +18,24 @@ Selected independent coursework from Arizona State University's CSE 446 (Softwar
 - Desktop and browser-based interfaces, including input handling, asynchronous HTTP requests and service response handling.
 - A messaging application with separate service and presentation layers, persisted message state and read/receive behavior.
 
+## Source code
+
+These selected source files are from my original CSE 446 submissions, with nonessential comments removed for portfolio presentation. The original implementation is unchanged.
+
+- **SOAP and desktop clients:** [Service contract](wcf-client-service/source/soap/CypherSoapServiceApp/IService1.cs), [hosted service](wcf-client-service/source/soap/CypherSoapServiceApp/Service1.svc.cs), [Windows Forms client](wcf-client-service/source/soap/CypherWinFormsClient/Form1.cs), [self-hosted service](wcf-client-service/source/soap/CypherSelfHostServiceProper/Program.cs), and [console client](wcf-client-service/source/soap/CypherConsoleClient/Program.cs).
+- **REST and MVC:** [REST service contract](wcf-client-service/source/rest-mvc/CypherRestService/IService1.cs), [service implementation](wcf-client-service/source/rest-mvc/CypherRestService/Service1.svc.cs), and [asynchronous MVC controller](wcf-client-service/source/rest-mvc/CypherMvcClient/Controllers/CypherController.cs). The corresponding model and Razor views are included.
+- **XML messaging:** [Messaging service contract](wcf-client-service/source/xml-messaging/MessagingRestService/IService1.cs), [XML persistence and retrieval implementation](wcf-client-service/source/xml-messaging/MessagingRestService/Service1.svc.cs), and [MVC message controller](wcf-client-service/source/xml-messaging/MsgApp/Controllers/MessageController.cs). The corresponding view models and Razor views are included.
+
+[Browse all selected source files](wcf-client-service/source/)
+
+The source selections are intended for code review, not a standalone build. Generated proxies and designer files, project scaffolding, third-party packages, build artifacts and submission documents are omitted. The original projects used Windows, Visual Studio and .NET Framework 4.8.
+
 ## Verification and scope
 
 The original Windows submission packages contain eight .NET Framework 4.8 projects. During portfolio review, all 34 declared C# compile-file references were found in the corresponding archives. The three original testing reports contain 15 screenshots in total; original reports and screenshots were reviewed for the behaviors described above.
 
 These are historical local Windows functional checks, not a fresh build or automated integration run. The applications are educational prototypes, not deployed or production-secure services. No production encryption, messaging security or performance guarantees are claimed.
 
-Course submissions, instructor materials and unredacted evidence are retained privately. This public case study describes the implemented work without providing assignment solutions.
+Original full submission archives, instructor materials and unredacted evidence are retained privately. Only selected implementation files are published here.
 
 [Return to Project Portfolio](../README.md)

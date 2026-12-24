@@ -1,0 +1,91 @@
+@model MsgApp.Models.ReceiverMessageViewModel
+
+@{
+    ViewBag.Title = "Receiver";
+}
+
+<h2>Message Receiver</h2>
+
+<p>
+    Retrieve new messages sent to a receiver.
+</p>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    @Html.ValidationSummary(
+        true,
+        "",
+        new { @class = "text-danger" })
+
+    <div class="form-group">
+        @Html.LabelFor(m => m.ReceiverID)
+
+        @Html.TextBoxFor(
+            m => m.ReceiverID,
+            new { @class = "form-control" })
+
+        @Html.ValidationMessageFor(
+            m => m.ReceiverID,
+            "",
+            new { @class = "text-danger" })
+    </div>
+
+    <div class="checkbox">
+        <label>
+            @Html.CheckBoxFor(m => m.Purge)
+            Delete all stored messages for this receiver
+        </label>
+    </div>
+
+    <br />
+
+    <button type="submit"
+            class="btn btn-primary">
+        Receive Messages
+    </button>
+}
+
+@if (!string.IsNullOrWhiteSpace(Model.StatusMessage))
+{
+    <br />
+
+    <div class="alert alert-info">
+        @Model.StatusMessage
+    </div>
+}
+
+@if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+{
+    <br />
+
+    <div class="alert alert-danger">
+        @Model.ErrorMessage
+    </div>
+}
+
+@if (Model.Messages != null && Model.Messages.Length > 0)
+{
+    <hr />
+
+    <h3>New Messages</h3>
+
+    <ul class="list-group">
+        @foreach (string message in Model.Messages)
+        {
+            <li class="list-group-item">
+                @message
+            </li>
+        }
+    </ul>
+}
+
+<hr />
+
+<p>
+    @Html.ActionLink(
+        "Open Sender Page",
+        "Sender",
+        "Message")
+</p>
