@@ -1,0 +1,24 @@
+name: CSE 446 Windows build
+
+on:
+  push:
+    branches: [main, portfolio/cse446-build]
+    paths:
+      - 'projects/wcf-client-service/source/**'
+      - '.github/workflows/cse446-windows-build.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2022
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: microsoft/setup-msbuild@v2
+      - name: Restore and build the four Visual Studio solutions
+        shell: powershell
+        run: |
+          & './projects/wcf-client-service/source/restore-and-build.ps1'

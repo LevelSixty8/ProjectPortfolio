@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CypherSelfHostServiceProper", "CypherSelfHostServiceProper\CypherSelfHostServiceProper.csproj", "{EAEA2CC2-F532-44A3-A102-354B844AA787}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CypherConsoleClient", "CypherConsoleClient\CypherConsoleClient.csproj", "{64552DD8-3CD3-48C3-900D-9ED3510BB4C7}"
+	ProjectSection(ProjectDependencies) = postProject
+		{EAEA2CC2-F532-44A3-A102-354B844AA787} = {EAEA2CC2-F532-44A3-A102-354B844AA787}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EAEA2CC2-F532-44A3-A102-354B844AA787}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EAEA2CC2-F532-44A3-A102-354B844AA787}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EAEA2CC2-F532-44A3-A102-354B844AA787}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EAEA2CC2-F532-44A3-A102-354B844AA787}.Release|Any CPU.Build.0 = Release|Any CPU
+		{64552DD8-3CD3-48C3-900D-9ED3510BB4C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64552DD8-3CD3-48C3-900D-9ED3510BB4C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64552DD8-3CD3-48C3-900D-9ED3510BB4C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64552DD8-3CD3-48C3-900D-9ED3510BB4C7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

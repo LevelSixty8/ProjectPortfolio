@@ -53,7 +53,7 @@ The Directive Zero prototype demonstrates C# gameplay systems for procedural lev
 
 **C# · .NET Framework 4.8 · WCF · SOAP/WSDL · REST · ASP.NET MVC · Windows Forms · XML**
 
-ASU CSE 446 coursework demonstrating service contracts, desktop and console clients, REST and MVC web integration, and XML-backed message state. Original Windows testing reports show SOAP and REST round trips and message retrieval behavior. Eight project files were reviewed for source completeness; historical evidence and limitations are described in the case study. [Browse selected implementation files](projects/wcf-client-service/source/).
+ASU CSE 446 coursework demonstrating service contracts, desktop and console clients, REST and MVC web integration, and XML-backed message state. Original Windows testing reports show SOAP and REST round trips and message retrieval behavior. Eight project files were reviewed for source completeness; historical evidence and limitations are described in the case study. [Browse the original project code, Visual Studio solutions and build instructions](projects/wcf-client-service/source/).
 
 ## Academic C++ case studies
 

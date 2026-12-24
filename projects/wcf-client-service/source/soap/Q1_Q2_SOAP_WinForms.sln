@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CypherSoapServiceApp", "CypherSoapServiceApp\CypherSoapServiceApp.csproj", "{BD18FBEF-3AF7-42BF-B57C-D06829AD5756}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CypherWinFormsClient", "CypherWinFormsClient\CypherWinFormsClient.csproj", "{0ECE5D6D-85D9-4ECA-A0B4-AF26AB399B57}"
+	ProjectSection(ProjectDependencies) = postProject
+		{BD18FBEF-3AF7-42BF-B57C-D06829AD5756} = {BD18FBEF-3AF7-42BF-B57C-D06829AD5756}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD18FBEF-3AF7-42BF-B57C-D06829AD5756}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD18FBEF-3AF7-42BF-B57C-D06829AD5756}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD18FBEF-3AF7-42BF-B57C-D06829AD5756}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD18FBEF-3AF7-42BF-B57C-D06829AD5756}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0ECE5D6D-85D9-4ECA-A0B4-AF26AB399B57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0ECE5D6D-85D9-4ECA-A0B4-AF26AB399B57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0ECE5D6D-85D9-4ECA-A0B4-AF26AB399B57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0ECE5D6D-85D9-4ECA-A0B4-AF26AB399B57}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
