@@ -1,42 +1,29 @@
-# WCF client–service application
+# C#/.NET client and service integration
 
-**C# · .NET Framework 4.8 · Windows Communication Foundation (WCF) · SOAP / WSDL · Windows Forms**
+**C# · .NET Framework 4.8 · WCF · SOAP/WSDL · REST · ASP.NET MVC · Windows Forms · XML**
 
-An Arizona State University advanced services coursework project demonstrating communication between independently hosted services and desktop clients.
+Selected independent coursework from Arizona State University's CSE 446 (Software Integration and Engineering). Three related implementations demonstrate service contracts, client/server communication, web integration and functional testing.
 
-## Implementation
+## Projects
 
-- Implemented a SOAP web service exposing two reversible character-transformation operations through a WCF service contract.
-- Built a Windows Forms client with a sender/receiver interface and a generated service reference for invoking those operations.
-- Implemented a separate self-hosted WCF service and a console client using a WCF channel.
-- Used input normalization and explicit service endpoints to exercise the same transformation from both clients.
+| Project | Engineering focus | Historical functional evidence |
+| --- | --- | --- |
+| WCF SOAP client and service | Hosted service, Windows Forms client, self-hosted WCF service and console client. | WSDL inspection, service availability and round-trip behavior in both clients. |
+| REST service and MVC client | WCF REST endpoints, asynchronous HTTP calls from an ASP.NET MVC controller, and separate sender/receiver pages. | Original Windows screenshots show successful direct endpoint requests and corresponding MVC page results. |
+| Messaging service and MVC client | REST client/server communication, persistent XML-backed message state and receiver-specific filtering. | Original screenshots show a successful submission, receipt of a new message and no new messages on a repeated receive. A purge workflow was exercised; the screenshots alone do not establish persistent deletion. |
 
-The character-shift transformation is an educational example used to demonstrate service communication.
+## What I implemented
 
-## Verification
+- .NET service contracts and client integrations using both SOAP and REST.
+- Desktop and browser-based interfaces, including input handling, asynchronous HTTP requests and service response handling.
+- A messaging application with separate service and presentation layers, persisted message state and read/receive behavior.
 
-The original Windows testing report and runtime screenshots record the following outcomes.
+## Verification and scope
 
-| Component | Recorded outcome |
-| --- | --- |
-| SOAP service | WSDL displayed both operations and SOAP binding. |
-| Windows Forms client | Completed an encrypt, send and decrypt sequence with the expected result. |
-| Self-hosted WCF service | Service started and displayed its endpoint and WSDL address. |
-| Console client | Invoked the self-hosted service and reproduced the original message. |
+The original Windows submission packages contain eight .NET Framework 4.8 projects. During portfolio review, all 34 declared C# compile-file references were found in the corresponding archives. The three original testing reports contain 15 screenshots in total; original reports and screenshots were reviewed for the behaviors described above.
 
-Example recorded in both client runs:
+These are historical local Windows functional checks, not a fresh build or automated integration run. The applications are educational prototypes, not deployed or production-secure services. No production encryption, messaging security or performance guarantees are claimed.
 
-```text
-Input:       Contrast5
-Seed:        2
-Transformed: Gtryvfwy9
-Recovered:   Contrast5
-```
-
-The final submission archive contains all four .NET Framework 4.8 projects. A later review confirmed that each project's declared C# source files are present and inspected the original runtime screenshots. The Windows service and desktop clients have historical execution evidence; a fresh Windows build and integration run have yet to be performed in the portfolio review.
-
-## Engineering focus
-
-Service contracts, SOAP integration, client/server communication, desktop GUI event handling, self-hosted services and functional verification.
+Course submissions, instructor materials and unredacted evidence are retained privately. This public case study describes the implemented work without providing assignment solutions.
 
 [Return to Project Portfolio](../README.md)
