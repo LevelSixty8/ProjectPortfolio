@@ -36,6 +36,7 @@ The map generator includes automated acceptance checks for graph connectivity, t
 - [Acceptance checks](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Acceptance.cs) — 600 configurations across three map profiles, 50 seeds and four party sizes.
 - [Successful GitHub Actions run](https://github.com/LevelSixty8/procedural-level-map-generator/actions/runs/50152141812) — recorded result for the acceptance matrix.
 - The acceptance code also contains separate forced-fallback fixtures that verify rejection, ordered fallback selection and exhaustion.
+- [Movement telemetry and reproducible diagnosis](projects/movement-telemetry.md) — C# diagnostic instrumentation and a historical comparison of configured versus observed simulated motion.
 
 [C#/.NET client and service integration](projects/wcf-client-service.md) documents historical functional checks for SOAP, REST/MVC and message retrieval. [Academic C++ case studies](#academic-c-case-studies) provide additional examples of testing and validation.
 
@@ -46,6 +47,7 @@ The Directive Zero prototype demonstrates C# gameplay systems for procedural lev
 - [Project and setup instructions](https://github.com/LevelSixty8/procedural-level-map-generator)
 - [Generation and replay implementation](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Program.cs)
 - [Map viewer](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Viewer/map.js)
+- [Movement telemetry case study](projects/movement-telemetry.md) — event-based diagnostics of simulated movement.
 
 ## Academic service development
 
