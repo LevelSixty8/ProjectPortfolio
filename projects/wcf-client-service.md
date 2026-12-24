@@ -28,7 +28,7 @@ These source files are from my original CSE 446 submissions. Nonessential commen
 
 [Browse the four Visual Studio solutions and Windows build instructions](wcf-client-service/source/)
 
-The project structure, required generated proxy/designer files and pinned dependency manifests are included. A restore/build script reconstructs the original NuGet frontend assets and builds all eight projects. The original projects used Windows, Visual Studio and .NET Framework 4.8. Fresh build verification is recorded separately from historical service runtime checks.
+The project structure, required generated proxy/designer files and pinned dependency manifests are included. A restore/build script reconstructs the original NuGet frontend assets and builds all eight projects. The original projects used Windows, Visual Studio and .NET Framework 4.8. **Fresh build:** [Windows GitHub Actions run](https://github.com/LevelSixty8/ProjectPortfolio/actions/runs/51495486691) passed for all four solutions and eight projects, after restoring the pinned packages. This confirms compilation, not fresh service/client runtime checks.
 
 ## Verification and scope
 
