@@ -1,77 +1,84 @@
 # Project Portfolio
 
-John Johnson | Computer Science, Arizona State University
+**John Johnson | B.S. Computer Science | Arizona State University**
 
-Selected software engineering work in C#, JavaScript and C++. Explore project source, technical documentation and recorded validation by area of engineering.
+Selected software engineering projects and implementation evidence in C#, C++, JavaScript and Unity. Each entry distinguishes original source, build or validation evidence, and any limitations.
 
-- [Software engineering and full-stack](#software-engineering-and-full-stack)
-- [Software testing and quality assurance](#software-testing-and-quality-assurance)
-- [Gameplay programming](#gameplay-programming)
-- [Academic service development](#academic-service-development)
-- [C++ algorithms and language processing](#c-algorithms-and-language-processing)
+[Selected projects](#selected-projects) · [Unity development](#independent-development-directive-zero) · [Software engineering](#software-engineering-and-full-stack) · [Testing and QA](#software-testing-and-quality-assurance) · [Gameplay programming](#gameplay-programming)
 
-## Featured project
+## Selected Projects
 
-### [Directive Zero — Procedural Level Map Generator](https://github.com/LevelSixty8/procedural-level-map-generator)
+<a id="featured-project"></a>
 
-**C# · .NET 8 · JavaScript · HTML/CSS**
+### 1. Procedural Level Map Generator
 
-An interactive, standalone prototype for Directive Zero, an independent game in development. I built seeded procedural generation, a browser-based map viewer, graph validation, route progression and deterministic replay.
+**C# · .NET 8 · JavaScript · HTTP/JSON**
 
-[Run the prototype](https://github.com/LevelSixty8/procedural-level-map-generator#getting-started) · [View source](https://github.com/LevelSixty8/procedural-level-map-generator) · [Automated validation run](https://github.com/LevelSixty8/procedural-level-map-generator/actions/runs/50152141812)
+Standalone, interactive procedural level generator for Directive Zero. Built seeded graph generation, branching route progression, a browser-based map viewer and deterministic replay.
 
-## Software engineering and full-stack
+[Project and setup](https://github.com/LevelSixty8/procedural-level-map-generator#getting-started) · [Source repository](https://github.com/LevelSixty8/procedural-level-map-generator) · [Automated validation](https://github.com/LevelSixty8/procedural-level-map-generator/actions/runs/50152141812)
 
-The browser interface communicates with the C# backend through HTTP and JSON endpoints to generate maps, navigate branching routes and export reproducible replays.
+Validation covers 600 combinations of map profiles, seeds and party sizes, plus separate forced-fallback fixtures.
 
-- [JavaScript viewer](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Viewer/map.js) — interactive map rendering and user actions.
-- [C# backend](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Program.cs) — generation, request handling and JSON responses.
-- [C#/.NET client and service integration](projects/wcf-client-service.md) — C#, WCF SOAP and REST, ASP.NET MVC, Windows Forms and a console client.
-- [C++ algorithms and language processing](#c-algorithms-and-language-processing) — parsing, program execution and graph algorithms.
-- [Unity multiplayer reward state](projects/networked-rewards.md) — server-authoritative state, duplicate claim protection and rollback path.
+<a id="academic-service-development"></a>
 
-## Software testing and quality assurance
+### 2. WCF and REST Service Applications
 
-The map generator includes automated acceptance checks for graph connectivity, traversal, progression, deterministic replay and fallback behavior.
+**C# · .NET Framework 4.8 · WCF · SOAP · REST · ASP.NET MVC · Windows Forms · XML**
 
-- [Acceptance checks](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Acceptance.cs) — 600 configurations across three map profiles, 50 seeds and four party sizes.
-- [Successful GitHub Actions run](https://github.com/LevelSixty8/procedural-level-map-generator/actions/runs/50152141812) — recorded result for the acceptance matrix.
-- The acceptance code also contains separate forced-fallback fixtures that verify rejection, ordered fallback selection and exhaustion.
-- [Movement telemetry and reproducible diagnosis](projects/movement-telemetry.md) — C# diagnostic instrumentation and a historical comparison of configured versus observed simulated motion.
+Arizona State University coursework implementing service contracts, desktop and web clients, asynchronous HTTP requests, and XML-backed messaging with persistent state.
 
-[C#/.NET client and service integration](projects/wcf-client-service.md) documents historical functional checks for SOAP, REST/MVC and message retrieval. [C++ algorithms and language processing](#c-algorithms-and-language-processing) provide additional examples of testing and validation.
+[Technical documentation](projects/wcf-client-service.md) · [Original source and build instructions](projects/wcf-client-service/source/) · [Verified Windows build](https://github.com/LevelSixty8/ProjectPortfolio/actions/runs/51495486691)
 
-## Gameplay programming
-
-The Directive Zero prototype demonstrates C# gameplay systems for procedural level generation, branching routes, map progression and deterministic replays.
-
-- [Project and setup instructions](https://github.com/LevelSixty8/procedural-level-map-generator)
-- [Generation and replay implementation](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Program.cs)
-- [Map viewer](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Viewer/map.js)
-- [Movement telemetry source and technical documentation](projects/movement-telemetry.md) — event-based diagnostics of simulated movement.
-- [Server-authoritative per-player rewards](projects/networked-rewards.md) — replicated state and historical two-player validation.
-- [Selected Unity source](projects/directive-zero/) — movement and multiplayer reward components.
-
-## Academic service development
-
-### [C#/.NET client and service integration](projects/wcf-client-service.md)
-
-**C# · .NET Framework 4.8 · WCF · SOAP/WSDL · REST · ASP.NET MVC · Windows Forms · XML**
-
-ASU CSE 446 coursework demonstrating service contracts, desktop and console clients, REST and MVC web integration, and XML-backed message state. Original Windows testing reports show SOAP and REST round trips and message retrieval behavior. Eight project files were reviewed for source completeness; historical evidence and limitations are described in the case study. [Browse the original project code, Visual Studio solutions and build instructions](projects/wcf-client-service/source/).
+All four Visual Studio solutions compiled after restoring dependencies. Historical functional evidence is documented separately from the fresh build.
 
 <a id="academic-c-case-studies"></a>
+<a id="c-algorithms-and-language-processing"></a>
 
-## C++ algorithms and language processing
+### 3. C++ Algorithms and Language Processing
 
-Selected implementation work completed at ASU, with implementation source, technical documentation and recorded validation.
+**C++ · Data structures · Recursive parsing · Semantic validation**
 
-| Project | Technical overview | Source / validation |
+Three Arizona State University projects demonstrating graph algorithms, intermediate representation generation and polynomial processing.
+
+| Project | Implementation source | Technical documentation |
 | --- | --- | --- |
-| Graph Algorithms | [Adjacency matrices, degree analysis and shortest paths](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/graph-algorithms.md) | [Original source, build instructions and example](projects/cpp/graph-algorithms/) — standalone C++11 build and fresh smoke test verified. |
-| Intermediate Representation Generator | [Parsing, instruction generation and control flow](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/intermediate-representation.md) | [Student-authored parser and build notes](projects/cpp/intermediate-representation/) — private build and fresh fixture subset verified; course framework is not distributed. |
-| Polynomial Processor | [Expression parsing, semantic validation and evaluation](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/polynomial-processor.md) | [Student-authored parser and validation notes](projects/cpp/polynomial-processor/) — private build and fresh fixture subset verified; course framework is not distributed. |
+| Graph Algorithms | [Source and build instructions](projects/cpp/graph-algorithms/) | [Adjacency matrices, degree analysis and shortest paths](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/graph-algorithms.md) |
+| Intermediate Representation Generator | [Student parser and notes](projects/cpp/intermediate-representation/) | [Parsing, instruction generation and control flow](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/intermediate-representation.md) |
+| Polynomial Processor | [Student parser and notes](projects/cpp/polynomial-processor/) | [Expression parsing, semantic validation and evaluation](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/polynomial-processor.md) |
 
-The original coursework results remain documented in the technical overviews. The Graph Algorithms project is independently runnable from the published source. The Intermediate Representation Generator and Polynomial Processor are reviewable source samples, not standalone public builds. Instructor-owned frameworks, tests and other restricted course materials are excluded.
+All three original implementations compiled during portfolio review. Graph Algorithms is independently runnable; the two language-processing projects are source-review samples validated against their private course frameworks.
+
+## Independent Development: Directive Zero
+
+**C# · Unity · Event-driven instrumentation · Netcode for GameObjects**
+
+Selected systems from the Unity multiplayer prototype support the development experience described on my résumé. The full project and its unpublished assets remain private.
+
+- [Movement telemetry](projects/movement-telemetry.md) — observational instrumentation for simulated movement, with original telemetry and locomotion source and historical diagnostic evidence.
+- [Server-authoritative per-player rewards](projects/networked-rewards.md) — independent replicated state, generation-scoped claim protection and a transaction rollback path, with historical host/client validation.
+- [Selected Unity implementation source](projects/directive-zero/) — four original C# components and a focused transaction excerpt.
+
+The published Unity files are source samples, not a standalone build or a claim of newly executed runtime tests.
+
+## Explore by Engineering Role
+
+### Software Engineering and Full-Stack
+
+- [Procedural map C# backend](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Program.cs) and [JavaScript viewer](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Viewer/map.js)
+- [WCF and REST service applications](#academic-service-development)
+- [C++ implementation projects](#c-algorithms-and-language-processing)
+
+### Software Testing and Quality Assurance
+
+- [Procedural map acceptance checks](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Acceptance.cs) and [automated validation run](https://github.com/LevelSixty8/procedural-level-map-generator/actions/runs/50152141812)
+- [Movement telemetry and reproducible diagnosis](projects/movement-telemetry.md)
+- [.NET build verification and historical functional evidence](projects/wcf-client-service.md)
+- [C++ source and validation examples](#c-algorithms-and-language-processing)
+
+### Gameplay Programming
+
+- [Procedural generation and replay](https://github.com/LevelSixty8/procedural-level-map-generator)
+- [Unity movement instrumentation and multiplayer reward state](projects/directive-zero/)
 
 [GitHub profile](https://github.com/LevelSixty8)
