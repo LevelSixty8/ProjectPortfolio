@@ -28,6 +28,7 @@ The browser interface communicates with the C# backend through HTTP and JSON end
 - [C# backend](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Program.cs) — generation, request handling and JSON responses.
 - [C#/.NET client and service integration](projects/wcf-client-service.md) — C#, WCF SOAP and REST, ASP.NET MVC, Windows Forms and a console client.
 - [C++ algorithms and language processing](#c-algorithms-and-language-processing) — parsing, program execution and graph algorithms.
+- [Unity multiplayer reward state](projects/networked-rewards.md) — server-authoritative state, duplicate claim protection and rollback path.
 
 ## Software testing and quality assurance
 
@@ -47,7 +48,9 @@ The Directive Zero prototype demonstrates C# gameplay systems for procedural lev
 - [Project and setup instructions](https://github.com/LevelSixty8/procedural-level-map-generator)
 - [Generation and replay implementation](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Program.cs)
 - [Map viewer](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Viewer/map.js)
-- [Movement telemetry case study](projects/movement-telemetry.md) — event-based diagnostics of simulated movement.
+- [Movement telemetry source and technical documentation](projects/movement-telemetry.md) — event-based diagnostics of simulated movement.
+- [Server-authoritative per-player rewards](projects/networked-rewards.md) — replicated state and historical two-player validation.
+- [Selected Unity source](projects/directive-zero/) — movement and multiplayer reward components.
 
 ## Academic service development
 

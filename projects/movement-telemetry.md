@@ -8,6 +8,13 @@ Directive Zero is an independent Unity multiplayer game prototype. Its movement 
 
 I implemented development-only observational telemetry, separate from the controller's movement and authority decisions. The objective was to make movement discrepancies easier to reproduce, diagnose and validate from recorded observations.
 
+## Implementation source
+
+- [PlayerMovementTelemetry.cs](directive-zero/source/movement/PlayerMovementTelemetry.cs) — full original diagnostic observer.
+- [FirstPersonMotor.cs](directive-zero/source/movement/FirstPersonMotor.cs) — original locomotion controller; the `UpdateDash` method emits actual and requested displacement, elapsed simulation time, and collision flags around `CharacterController.Move`.
+
+Both are unchanged files from the December 1 gameplay checkpoint. [Browse the source bundle and provenance](directive-zero/).
+
 ## Implementation
 
 - Sample position and elapsed frame time to derive actual displacement and velocity; record acceleration, stopping, reversal and jump measurements.
@@ -15,7 +22,7 @@ I implemented development-only observational telemetry, separate from the contro
 - Distinguish a level-ground landing from an elevated landing, and separate movement trials affected by other movement states. This helps avoid comparing unlike observations.
 - Keep instrumentation observational and scoped to the locally controlled player; emit completed trial summaries for debugging without changing the gameplay controller.
 
-The later event-based telemetry implementation is in the private Unity development project. The excerpt below is a **historical runtime observation from an earlier movement checkpoint**, not a run of that final source revision.
+The event-based telemetry implementation is published above as selected source from the private Unity development project. The excerpt below is a **historical runtime observation from an earlier movement checkpoint**, not a run of that final source revision.
 
 ## Recorded diagnostic example
 
@@ -50,8 +57,12 @@ A separate ground acceleration log recorded a configured maximum of 7.000 m/s, a
 - Diagnosis using logged evidence and like-for-like test conditions.
 - Separation of observational diagnostics from application behavior.
 
-The original private source and full logs are retained separately. The historical runtime observation is not a fresh build, an exhaustive test suite, physical equipment integration, or proof of universal accuracy.
+The complete Unity project and full logs are retained separately. The historical runtime observation is not a fresh build, an exhaustive test suite, physical equipment integration, or proof of universal accuracy.
 
 For a related reproducible testing example, see the public [procedural map generator](https://github.com/LevelSixty8/procedural-level-map-generator) and its [automated validation run](https://github.com/LevelSixty8/procedural-level-map-generator/actions/runs/50152141812), covering 600 seed/profile/party configurations plus separate fallback fixtures.
+
+## Related Unity system
+
+[Server-authoritative per-player rewards](networked-rewards.md) — original networking components, virtual reward transaction and historical host/client validation.
 
 [Return to Project Portfolio](../README.md)
