@@ -61,14 +61,14 @@ ASU CSE 446 coursework demonstrating service contracts, desktop and console clie
 
 ## C++ algorithms and language processing
 
-Selected implementation work completed at ASU, with project documentation, source where redistribution is permitted, and recorded validation.
+Selected implementation work completed at ASU, with implementation source, technical documentation and recorded validation.
 
 | Project | Technical overview | Source / validation |
 | --- | --- | --- |
 | Graph Algorithms | [Adjacency matrices, degree analysis and shortest paths](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/graph-algorithms.md) | [Original source, build instructions and example](projects/cpp/graph-algorithms/) — standalone C++11 build and fresh smoke test verified. |
 | Intermediate Representation Generator | [Parsing, instruction generation and control flow](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/intermediate-representation.md) | [Student-authored parser and build notes](projects/cpp/intermediate-representation/) — private build and fresh fixture subset verified; course framework is not distributed. |
-| Polynomial Processor | [Expression parsing, semantic validation and evaluation](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/polynomial-processor.md) | Fresh private build and fixture subset verified; public source withheld due to explicit course-source redistribution notices. |
+| Polynomial Processor | [Expression parsing, semantic validation and evaluation](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/polynomial-processor.md) | [Student-authored parser and validation notes](projects/cpp/polynomial-processor/) — private build and fresh fixture subset verified; course framework is not distributed. |
 
-The original coursework results remain documented in the technical overviews. The Graph Algorithms project is independently runnable from the published source. The Intermediate Representation Generator is a reviewable source sample, not a standalone public build. Instructor-owned frameworks, tests and other restricted course materials are excluded.
+The original coursework results remain documented in the technical overviews. The Graph Algorithms project is independently runnable from the published source. The Intermediate Representation Generator and Polynomial Processor are reviewable source samples, not standalone public builds. Instructor-owned frameworks, tests and other restricted course materials are excluded.
 
 [GitHub profile](https://github.com/LevelSixty8)
