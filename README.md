@@ -2,13 +2,13 @@
 
 John Johnson | Computer Science, Arizona State University
 
-Selected work in C#, JavaScript and C++. Explore the projects by area of engineering.
+Selected software engineering work in C#, JavaScript and C++. Explore project source, technical documentation and recorded validation by area of engineering.
 
 - [Software engineering and full-stack](#software-engineering-and-full-stack)
 - [Software testing and quality assurance](#software-testing-and-quality-assurance)
 - [Gameplay programming](#gameplay-programming)
 - [Academic service development](#academic-service-development)
-- [Academic C++ case studies](#academic-c-case-studies)
+- [C++ algorithms and language processing](#c-algorithms-and-language-processing)
 
 ## Featured project
 
@@ -27,7 +27,7 @@ The browser interface communicates with the C# backend through HTTP and JSON end
 - [JavaScript viewer](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Viewer/map.js) — interactive map rendering and user actions.
 - [C# backend](https://github.com/LevelSixty8/procedural-level-map-generator/blob/c9e456b02ea94e00a30e521cdd2477480a819e93/ConsoleApp/Program.cs) — generation, request handling and JSON responses.
 - [C#/.NET client and service integration](projects/wcf-client-service.md) — C#, WCF SOAP and REST, ASP.NET MVC, Windows Forms and a console client.
-- [Academic C++ case studies](#academic-c-case-studies) — parsing, program execution and graph algorithms.
+- [C++ algorithms and language processing](#c-algorithms-and-language-processing) — parsing, program execution and graph algorithms.
 
 ## Software testing and quality assurance
 
@@ -38,7 +38,7 @@ The map generator includes automated acceptance checks for graph connectivity, t
 - The acceptance code also contains separate forced-fallback fixtures that verify rejection, ordered fallback selection and exhaustion.
 - [Movement telemetry and reproducible diagnosis](projects/movement-telemetry.md) — C# diagnostic instrumentation and a historical comparison of configured versus observed simulated motion.
 
-[C#/.NET client and service integration](projects/wcf-client-service.md) documents historical functional checks for SOAP, REST/MVC and message retrieval. [Academic C++ case studies](#academic-c-case-studies) provide additional examples of testing and validation.
+[C#/.NET client and service integration](projects/wcf-client-service.md) documents historical functional checks for SOAP, REST/MVC and message retrieval. [C++ algorithms and language processing](#c-algorithms-and-language-processing) provide additional examples of testing and validation.
 
 ## Gameplay programming
 
@@ -57,16 +57,18 @@ The Directive Zero prototype demonstrates C# gameplay systems for procedural lev
 
 ASU CSE 446 coursework demonstrating service contracts, desktop and console clients, REST and MVC web integration, and XML-backed message state. Original Windows testing reports show SOAP and REST round trips and message retrieval behavior. Eight project files were reviewed for source completeness; historical evidence and limitations are described in the case study. [Browse the original project code, Visual Studio solutions and build instructions](projects/wcf-client-service/source/).
 
-## Academic C++ case studies
+<a id="academic-c-case-studies"></a>
 
-Selected implementation work completed at ASU, presented as concise technical case studies.
+## C++ algorithms and language processing
 
-| Project | Focus | Earlier recorded test results |
+Selected implementation work completed at ASU, with project documentation, source where redistribution is permitted, and recorded validation.
+
+| Project | Technical overview | Source / validation |
 | --- | --- | --- |
-| [Intermediate Representation Generator](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/intermediate-representation.md) | Parsing, intermediate representation and control-flow execution | 201/201 |
-| [Polynomial Processor](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/polynomial-processor.md) | Expression parsing, semantic validation and evaluation | 154/154 |
-| [Graph Algorithms](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/graph-algorithms.md) | Graph traversal and shortest-path computation | 221/221 valid-graph cases |
+| Graph Algorithms | [Adjacency matrices, degree analysis and shortest paths](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/graph-algorithms.md) | [Original source, build instructions and example](projects/cpp/graph-algorithms/) — standalone C++11 build and fresh smoke test verified. |
+| Intermediate Representation Generator | [Parsing, instruction generation and control flow](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/intermediate-representation.md) | [Student-authored parser and build notes](projects/cpp/intermediate-representation/) — private build and fresh fixture subset verified; course framework is not distributed. |
+| Polynomial Processor | [Expression parsing, semantic validation and evaluation](https://github.com/LevelSixty8/procedural-level-map-generator/blob/main/projects/polynomial-processor.md) | Fresh private build and fixture subset verified; public source withheld due to explicit course-source redistribution notices. |
 
-All three projects compiled again during the portfolio review. Graph Algorithms also passed a shortest-path smoke test. The original full test suites have historical results listed above. Course source and supplied frameworks are retained separately.
+The original coursework results remain documented in the technical overviews. The Graph Algorithms project is independently runnable from the published source. The Intermediate Representation Generator is a reviewable source sample, not a standalone public build. Instructor-owned frameworks, tests and other restricted course materials are excluded.
 
 [GitHub profile](https://github.com/LevelSixty8)
